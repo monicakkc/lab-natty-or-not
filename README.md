@@ -23,29 +23,23 @@ Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisicu
 # Título do Projeto Extremamente Aesthetic ;)
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+Foto Realista de personagem fictício para apresentação em evento nerd
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+Chat GPT
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+Para promover um evento nerd em minha organização precisava divulgar em redes sociais uma foto de um personagem que faria cosplay.
+Utilizando o prompt abaixo consegui uma foto realista do personagem escolhido:
+
+"Considerando que irei participar de um evento nerd, preciso criar uma foto realista da personagem Lady Dimitresco do jogo Resident Evil. Crie com elementos bem característicos da personagem e um ambiente de acordo, porém a foto deve ser apenas de rosto e dorso, pois sereá utilizada em post de rede social"
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
+<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/35788868-d35b-4655-9e5f-c473f30381d1" />
+
 
 ## 💭 Reflexão (Opcional)
 Comente sobre o desafio de criar algo 'natty' com IA.
 ```
 
-### Exemplos e Insigths
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
-
-## Links Interessantes
-
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
-
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
