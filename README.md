@@ -36,10 +36,7 @@ Utilizando o prompt abaixo consegui uma foto realista do personagem escolhido:
 
 ## 🚀 Resultados
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/35788868-d35b-4655-9e5f-c473f30381d1" alt="Lady Dimitrescu - Resultado gerado por IA" width="600">
-</p>
-
+![Lady Dimitrescu - Resultado gerado por IA](https://github.com/user-attachments/assets/35788868-d35b-4655-9e5f-c473f30381d1)
 
 ## 💭 Reflexão (Opcional)
 Comente sobre o desafio de criar algo 'natty' com IA.
