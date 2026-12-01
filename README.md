@@ -35,7 +35,7 @@ Utilizando o prompt abaixo consegui uma foto realista do personagem escolhido:
 "Considerando que irei participar de um evento nerd, preciso criar uma foto realista da personagem Lady Dimitresco do jogo Resident Evil. Crie com elementos bem característicos da personagem e um ambiente de acordo, porém a foto deve ser apenas de rosto e dorso, pois sereá utilizada em post de rede social"
 
 ## 🚀 Resultados
-<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/35788868-d35b-4655-9e5f-c473f30381d1" />
+https://github.com/user-attachments/assets/35788868-d35b-4655-9e5f-c473f30381d1
 
 
 ## 💭 Reflexão (Opcional)
